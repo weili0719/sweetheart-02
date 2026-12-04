@@ -1,0 +1,1 @@
+![](//badgen.net/badge/L/MIT)![](//badgen.net/badge/P/3.13)![](//badgen.net/badge/M/fun)
